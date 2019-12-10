@@ -5,4 +5,4 @@
 
 Finalizar con `npm install`
 
-[volver](Editing Instalación)
+[volver](home)
